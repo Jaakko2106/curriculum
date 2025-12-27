@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CV",
+  "description": "Interaktiivinen ansioluettelo graafiselle suunnittelijalle, rakennettu Reactilla ja Tailwind CSS:llä. Sisältää sulavat animaatiot, off-canvas-valikon ja modaaliportfolio-näkymän.",
+  "requestFramePermissions": []
+}
